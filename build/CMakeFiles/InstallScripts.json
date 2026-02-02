@@ -1,0 +1,11 @@
+{
+	"Configs" : 
+	[
+		"Debug"
+	],
+	"InstallScripts" : 
+	[
+		"C:/tools/paralela2026/TrabajoGrupal/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

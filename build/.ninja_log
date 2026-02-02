@@ -1,0 +1,11 @@
+# ninja log v7
+8	69	7916971074592761	CMakeFiles/grupal.dir/Debug/scanhs_serial.cpp.obj	293ed003785a0665
+6	378	7916971323891589	CMakeFiles/grupal.dir/Debug/main.cpp.obj	f0e6d9643477392b
+378	945	7916971327645875	Debug/grupal.exe	acd15b4a85830e68
+24	647	7916985327118777	CMakeFiles/grupal.dir/Debug/scanbl_simd.cpp.obj	25c2093ed0cd86a5
+29	648	7916985327160722	CMakeFiles/grupal.dir/Debug/scanhs_openmp.cpp.obj	6217ec1f639648cf
+21	649	7916985327048761	CMakeFiles/grupal.dir/Debug/scanhs_simd.cpp.obj	8dbc06deabe57974
+32	650	7916985327190732	CMakeFiles/grupal.dir/Debug/scanbl_openmp.cpp.obj	72d52583988f4f3b
+17	1571	7916985327022774	CMakeFiles/grupal.dir/Debug/scanbl_serial.cpp.obj	27038dc888b0b8fc
+4	402	7916985535525691	CMakeFiles/grupal.dir/Debug/main.cpp.obj	f0e6d9643477392b
+403	1479	7916985539553779	Debug/grupal.exe	f4d159b418d29dfb

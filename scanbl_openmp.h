@@ -1,0 +1,4 @@
+#ifndef SCANBL_OPENMP_H
+#define SCANBL_OPENMP_H
+
+#endif // SCANBL_OPENMP_H

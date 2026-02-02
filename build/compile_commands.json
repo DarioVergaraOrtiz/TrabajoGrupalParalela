@@ -1,0 +1,128 @@
+[
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\main.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\main.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/main.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanhs_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanhs_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanbl_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanbl_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanhs_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanhs_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanbl_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanbl_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanhs_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanhs_openmp.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -g -o CMakeFiles\\grupal.dir\\Debug\\scanbl_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Debug/scanbl_openmp.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\main.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\main.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/main.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanhs_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanhs_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanbl_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanbl_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanhs_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanhs_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanbl_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanbl_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanhs_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanhs_openmp.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O3 -DNDEBUG -o CMakeFiles\\grupal.dir\\Release\\scanbl_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/Release/scanbl_openmp.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\main.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\main.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/main.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanhs_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanhs_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanbl_serial.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_serial.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_serial.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanbl_serial.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanhs_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanhs_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanbl_simd.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_simd.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_simd.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanbl_simd.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanhs_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanhs_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanhs_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanhs_openmp.cpp.obj"
+},
+{
+  "directory": "C:/tools/paralela2026/TrabajoGrupal/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -O2 -g -DNDEBUG -o CMakeFiles\\grupal.dir\\RelWithDebInfo\\scanbl_openmp.cpp.obj -c C:\\tools\\paralela2026\\TrabajoGrupal\\scanbl_openmp.cpp",
+  "file": "C:/tools/paralela2026/TrabajoGrupal/scanbl_openmp.cpp",
+  "output": "C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir/RelWithDebInfo/scanbl_openmp.cpp.obj"
+}
+]
