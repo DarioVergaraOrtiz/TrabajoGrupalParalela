@@ -1,3 +1,0 @@
-C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/grupal.dir
-C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/edit_cache.dir
-C:/tools/paralela2026/TrabajoGrupal/build/CMakeFiles/rebuild_cache.dir
