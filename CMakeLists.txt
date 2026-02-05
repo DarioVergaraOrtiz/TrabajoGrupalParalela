@@ -14,6 +14,8 @@ scanhs_simd.cpp
 scanbl_simd.cpp
 scanhs_openmp.cpp
 scanbl_openmp.cpp
+scanhs_openmp_simd.cpp
+scanbl_openmp_simd.cpp
 )
 
 target_link_libraries(grupal PRIVATE 
