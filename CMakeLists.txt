@@ -8,14 +8,9 @@ find_package(SFML COMPONENTS Network Graphics Window Audio System CONFIG REQUIRE
 
 add_executable(grupal 
 main.cpp
-scanhs_serial.cpp
-scanbl_serial.cpp
-scanhs_simd.cpp
-scanbl_simd.cpp
-scanhs_openmp.cpp
-scanbl_openmp.cpp
-scanhs_openmp_simd.cpp
-scanbl_openmp_simd.cpp
+scan/scanhs.cpp
+scan/scanbl.cpp
+histogram/hist.cpp
 )
 
 target_link_libraries(grupal PRIVATE 
